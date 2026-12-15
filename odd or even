@@ -1,0 +1,40 @@
+#no para no return
+def number1 ():
+    numb = int(input("odd or even"))
+    o = numb %2
+    if o == 2:
+        print("even")
+    else:
+        print("odd")
+number1()
+
+#with para no return
+def number2(val):
+    o =val % 2
+    if o == 0:
+        print("even")
+    else:
+        print("odd")
+val = int(input("val"))
+number2(val)
+#with para with return
+def num3(third):
+    z = third % 2
+    if z == 0:
+        return "even"
+    else:
+        return "odd"
+third = int(input("third"))
+final = num3(third)
+print(final)
+    
+#with para with return
+def number1  (numbers):
+    n = numbers % 2
+    if n == 0:
+        return "even"
+    else:
+        return "odd"
+numbers = int(input("value : "))
+result = number1(numbers)
+print(result)
